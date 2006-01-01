@@ -21,6 +21,12 @@
 #   * ^X-Loop: debian-announce@lists.debian.org
 #   .debian/
 
+# Latest version can be checked-out from my SVN repository:
+#   https://intrigeri.boum.org/svn/pub/procmail2maildrop
+
+# Version:
+#   $Id: procmail2maildrop.pl 2 2006-01-01 19:05:10Z intrigeri $
+
 # Synopsys:
 #   procmail2maildrop.pl <procmailrc filepath> [mailfilter filepath]
 #   where:
@@ -30,6 +36,7 @@
 #       to (over)write the output ; else, stdout will be used.
 
 # Changelog
+#    * 2006 01 01: added SVN version information and URL
 #    * 2005 11 14: keep (recognized) rules order
 #    * 2005 11 13: initial version
 
