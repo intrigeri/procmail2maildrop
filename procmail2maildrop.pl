@@ -25,7 +25,7 @@
 #   https://intrigeri.boum.org/svn/pub/procmail2maildrop
 
 # Version:
-#   $Id: procmail2maildrop.pl 2 2006-01-01 19:05:10Z intrigeri $
+#   $Id: procmail2maildrop.pl 3 2006-01-01 19:06:08Z intrigeri $
 
 # Synopsys:
 #   procmail2maildrop.pl <procmailrc filepath> [mailfilter filepath]
