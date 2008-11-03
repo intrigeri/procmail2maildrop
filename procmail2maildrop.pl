@@ -1,6 +1,6 @@
 #! /usr/bin/perl -w
 
-# Copyright (C) 2005 intrigeri@boum.org -- property is theft.
+# Copyright (C) 2005,2008 intrigeri@boum.org -- property is theft.
 #
 # This program is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -21,11 +21,8 @@
 #   * ^X-Loop: debian-announce@lists.debian.org
 #   .debian/
 
-# Latest version can be checked-out from my SVN repository:
-#   https://intrigeri.boum.org/svn/pub/procmail2maildrop
-
-# Version:
-#   $Id: procmail2maildrop.pl 3 2006-01-01 19:06:08Z intrigeri $
+# Latest version can be checked-out from my Git repository:
+#   git clone git://gaffer.ptitcanardnoir.org/procmail2maildrop.git
 
 # Synopsys:
 #   procmail2maildrop.pl <procmailrc filepath> [mailfilter filepath]
@@ -36,6 +33,7 @@
 #       to (over)write the output ; else, stdout will be used.
 
 # Changelog
+#    * 2008 11 03: reflect migration to Git
 #    * 2006 01 01: added SVN version information and URL
 #    * 2005 11 14: keep (recognized) rules order
 #    * 2005 11 13: initial version
